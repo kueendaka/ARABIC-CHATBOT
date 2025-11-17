@@ -24,3 +24,39 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.font-arabic {
+  font-family: var(--font-arabic), 'Cairo', 'Segoe UI', 'Tahoma', 'Arial', sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  font-feature-settings: "liga" 1, "calt" 1;
+}
+
+/* Better Arabic text rendering */
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] * {
+  direction: rtl;
+  text-align: inherit;
+}
+
+/* Smooth scrolling for chat */
+.overflow-y-auto {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.3) transparent;
+}
+
+.overflow-y-auto::-webkit-scrollbar {
+  width: 6px;
+}
+
+.overflow-y-auto::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.overflow-y-auto::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+}
